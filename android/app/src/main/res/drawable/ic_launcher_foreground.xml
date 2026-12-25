@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M24,0h60a24,24 0,0 1,24 24v60a24,24 0,0 1,-24 24h-60a24,24 0,0 1,-24 -24v-60a24,24 0,0 1,24 -24z" />
+    <!-- Sound wave bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,46a4,4 0,0 1,4 4v8a4,4 0,0 1,-8 0v-8a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,36a4,4 0,0 1,4 4v28a4,4 0,0 1,-8 0v-28a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#99F6E4"
+        android:pathData="M54,26a4,4 0,0 1,4 4v48a4,4 0,0 1,-8 0v-48a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,36a4,4 0,0 1,4 4v28a4,4 0,0 1,-8 0v-28a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,46a4,4 0,0 1,4 4v8a4,4 0,0 1,-8 0v-8a4,4 0,0 1,4 -4z" />
+</vector>
